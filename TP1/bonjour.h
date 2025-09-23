@@ -1,0 +1,2 @@
+// déclaration
+void bonjour();
