@@ -1,4 +1,5 @@
 #include "collision.h"
+#include "quatree.h"
 
 int main() {
     struct sprite mes_sprites[100];

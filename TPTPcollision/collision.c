@@ -1,5 +1,6 @@
 #include <stdlib.h>
 #include "collision.h"
+#include "quatree.h"
 
 // generer un sprite aléatoire
 struct sprite sprite_aleatoire(int w, int h) {
@@ -28,3 +29,5 @@ int compte_collision(struct sprite sprites[], int nb_sprites) {
     }
     return n_collision;
 }
+
+
